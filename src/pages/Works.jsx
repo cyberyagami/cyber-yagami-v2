@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom";
+import BackButton from "../components/BackButton";
 import useScrollAnimation from "../components/useScrollAnimation";
 import proj1 from "../assets/projetsave1/PHOTOPROJET11.png";
 import proj2 from "../assets/projetsave2/PHOTOPROJET21.png";
@@ -27,6 +28,7 @@ export default function Works() {
       ref={ref}
       className="scroll-reveal bg-[#FDFDFD] min-h-screen py-20 px-6 md:py-32 md:px-12 relative overflow-hidden"
     >
+      <BackButton className="mb-8" />
       <div className="max-w-5xl mx-auto">
         <h2
           className="font-bebas text-[#0284C7] text-4xl md:text-5xl tracking-tight mb-14 uppercase"

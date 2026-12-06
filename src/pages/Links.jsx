@@ -1,13 +1,12 @@
+import BackButton from "../components/BackButton";
 import useScrollAnimation from "../components/useScrollAnimation";
 import { ExternalLink, Mail } from "lucide-react";
 
 const links = [
-  { name: "YouTube", href: "https://youtube.com", external: true },
-  { name: "TikTok", href: "https://tiktok.com", external: true },
-  { name: "Instagram", href: "https://instagram.com", external: true },
-  { name: "LinkedIn", href: "https://linkedin.com", external: true },
-  { name: "GitHub", href: "https://github.com", external: true },
-  { name: "Telegram", href: "https://t.me", external: true },
+  { name: "YouTube", href: "https://www.youtube.com/channel/UC8GHD2NXyBYgiSMrcJ9WFWg", external: true },
+  { name: "Instagram", href: "https://www.instagram.com/cayberyagami/", external: true },
+  { name: "LinkedIn", href: "https://www.linkedin.com/in/cayber-yagami-131824454/", external: true },
+  { name: "GitHub", href: "https://github.com/cyberyagami", external: true },
   { name: "Email", href: "mailto:cayberyagami@gmail.com", external: false },
 ];
 
@@ -19,6 +18,7 @@ export default function Links() {
       ref={ref}
       className="scroll-reveal bg-[#FDFDFD] min-h-screen py-20 px-6 md:py-32 md:px-12 relative overflow-hidden"
     >
+      <BackButton className="mb-8" />
       <div className="max-w-md mx-auto">
         <h2
           className="font-bebas text-[#0284C7] text-4xl md:text-5xl tracking-tight mb-2 uppercase"

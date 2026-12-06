@@ -12,9 +12,8 @@ const services = [
 ];
 
 const socials = [
-  { name: "YouTube", link: "https://youtube.com" },
-  { name: "TikTok", link: "https://tiktok.com" },
-  { name: "Instagram", link: "https://instagram.com" },
+  { name: "YouTube", link: "https://www.youtube.com/channel/UC8GHD2NXyBYgiSMrcJ9WFWg" },
+  { name: "Instagram", link: "https://www.instagram.com/cayberyagami/" },
 ];
 
 const featured = [
@@ -131,12 +130,14 @@ export default function Home() {
                 >
                   {project.title}
                 </h3>
-                <Link
-                  to="/works"
+                <a
+                  href={project.link}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="inline-flex items-center gap-1.5 font-inter text-[#0284C7] text-xs font-medium hover:text-[#0284C7]/90 transition-colors duration-300"
                 >
                   View project <ArrowUpRight size={14} strokeWidth={2} />
-                </Link>
+                </a>
               </div>
             ))}
           </div>

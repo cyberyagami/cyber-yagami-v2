@@ -1,3 +1,4 @@
+import BackButton from "../components/BackButton";
 import useScrollAnimation from "../components/useScrollAnimation";
 
 export default function About() {
@@ -8,6 +9,7 @@ export default function About() {
       ref={ref}
       className="scroll-reveal bg-[#FDFDFD] min-h-screen py-20 px-6 md:py-32 md:px-12 relative overflow-hidden"
     >
+      <BackButton className="mb-8" />
       <div className="max-w-2xl mx-auto">
         <h2
           className="font-bebas text-[#0284C7] text-4xl md:text-5xl tracking-tight mb-10 uppercase"

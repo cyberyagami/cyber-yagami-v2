@@ -1,4 +1,4 @@
-import { Link } from "react-router-dom";
+import BackButton from "../components/BackButton";
 import useScrollAnimation from "../components/useScrollAnimation";
 import { ExternalLink, Mail } from "lucide-react";
 
@@ -15,6 +15,7 @@ export default function Contact() {
       ref={ref}
       className="scroll-reveal bg-[#E0F2FE] min-h-screen py-20 px-6 md:py-32 md:px-12 text-center relative overflow-hidden"
     >
+      <BackButton className="mb-8" />
       <div className="max-w-2xl mx-auto">
         <h2
           className="font-bebas text-[#0A192F] text-4xl md:text-5xl tracking-tight mb-6 uppercase"
