@@ -1,4 +1,4 @@
-import profilePic from "../../../assets/photo profile/PHOTO PROFILE.jpg";
+import profilePic from "../assets/PHOTO PROFILE.jpg";
 
 export default function Hero() {
   return (
