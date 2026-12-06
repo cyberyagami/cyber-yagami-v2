@@ -1,5 +1,7 @@
 @import "tailwindcss";
 
+@custom-variant dark (&:where(.dark, .dark *));
+
 @theme {
   --font-bebas: "Bebas Neue", sans-serif;
   --font-inter: "Inter", sans-serif;
@@ -45,4 +47,18 @@
 
 .fade-in-page {
   animation: fadeInPage 0.45s ease-out both;
+}
+
+html {
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+body {
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Force Footer Background in Dark Mode - HTML class override */
+html.dark footer {
+  background-color: #050C1A !important; /* Very dark, almost black */
+  border-top: 1px solid rgba(255, 255, 255, 0.1) !important;
 }

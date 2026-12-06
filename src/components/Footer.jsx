@@ -1,6 +1,42 @@
+import { useState, useEffect } from "react";
+
 export default function Footer() {
+  const [isDark, setIsDark] = useState(
+    typeof document !== "undefined" &&
+      document.documentElement.classList.contains("dark")
+  );
+
+  useEffect(() => {
+    const html = document.documentElement;
+
+    const updateDark = () => {
+      setIsDark(html.classList.contains("dark"));
+    };
+
+    updateDark();
+
+    const observer = new MutationObserver(updateDark);
+    observer.observe(html, { attributes: true, attributeFilter: ["class"] });
+
+    return () => observer.disconnect();
+  }, []);
+
+  const channels = [
+    { name: "INSTAGRAM", link: "https://www.instagram.com/cayberyagami/" },
+    { name: "GITHUB", link: "https://github.com/cyberyagami" },
+    { name: "LINKEDIN", link: "https://www.linkedin.com/in/cayber-yagami-131824454/" },
+    { name: "TELEGRAM", link: "https://t.me" },
+    { name: "EMAIL", link: "mailto:cayberyagami@gmail.com" },
+  ];
+
   return (
-    <footer className="bg-[#0A192F] text-white overflow-hidden relative">
+    <footer
+      className="text-white overflow-hidden relative dark:border-t dark:border-white/10"
+      style={{
+        backgroundColor: isDark ? "#050C1A" : "#0A192F",
+        transition: "background-color 0.3s ease",
+      }}
+    >
       <div className="max-w-6xl mx-auto px-6 md:px-12 py-12 relative z-10">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-start mb-12">
           {/* Left Column: Channels */}
@@ -9,13 +45,7 @@ export default function Footer() {
               Channels
             </h3>
             <ul className="space-y-3">
-              {[
-                { name: "INSTAGRAM", link: "https://instagram.com" },
-                { name: "GITHUB", link: "https://github.com" },
-                { name: "LINKEDIN", link: "https://linkedin.com" },
-                { name: "TELEGRAM", link: "https://t.me" },
-                { name: "EMAIL", link: "mailto:cayberyagami@gmail.com" },
-              ].map((channel) => (
+              {channels.map((channel) => (
                 <li key={channel.name}>
                   <a
                     href={channel.link}

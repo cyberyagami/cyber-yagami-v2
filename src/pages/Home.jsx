@@ -3,7 +3,7 @@ import Hero from "../components/Hero";
 import useScrollAnimation from "../components/useScrollAnimation";
 import proj1 from "../assets/projetsave1/PHOTOPROJET11.png";
 import proj2 from "../assets/projetsave2/PHOTOPROJET21.png";
-import { ExternalLink, Mail, ArrowUpRight } from "lucide-react";
+import { ExternalLink, ArrowUpRight } from "lucide-react";
 
 const services = [
   { num: "01", title: "Frontend Development", desc: "Responsive, accessible interfaces." },
@@ -13,6 +13,7 @@ const services = [
 
 const socials = [
   { name: "YouTube", link: "https://www.youtube.com/channel/UC8GHD2NXyBYgiSMrcJ9WFWg" },
+  { name: "TikTok", link: "https://tiktok.com" },
   { name: "Instagram", link: "https://www.instagram.com/cayberyagami/" },
 ];
 
@@ -27,7 +28,7 @@ export default function Home() {
   return (
     <main
       ref={ref}
-      className="scroll-reveal bg-[#FDFDFD] min-h-screen py-8 px-6 md:py-16 md:px-12 relative overflow-hidden"
+      className="scroll-reveal bg-[#FDFDFD] dark:bg-[#0A192F] min-h-screen py-8 px-6 md:py-16 md:px-12 relative overflow-hidden"
     >
       {/* Hero Section */}
       <Hero />
@@ -51,11 +52,11 @@ export default function Home() {
                   </span>
                   <div className="flex-1">
                     <h3
-                      className="font-inter text-[#0A192F] text-lg font-semibold tracking-tight"
+                      className="font-inter text-[#0A192F] text-lg font-semibold tracking-tight dark:text-[#FDFDFD]"
                     >
                       {service.title}
                     </h3>
-                    <p className="font-inter text-[#0A192F]/70 text-sm leading-relaxed mt-1">
+                    <p className="font-inter text-[#0A192F]/70 text-sm leading-relaxed mt-1 dark:text-[#FDFDFD]/80">
                       {service.desc}
                     </p>
                   </div>
@@ -67,10 +68,10 @@ export default function Home() {
       </section>
 
       {/* Social Media Box */}
-      <section className="bg-[#E0F2FE] py-20 px-6 md:py-32">
+      <section className="bg-[#E0F2FE] dark:bg-[#0A192F] py-20 px-6 md:py-32">
         <div className="max-w-2xl mx-auto text-center">
           <h2
-            className="font-bebas text-[#0A192F] text-3xl md:text-4xl tracking-tight mb-6"
+            className="font-bebas text-[#0A192F] text-3xl md:text-4xl tracking-tight mb-6 dark:text-[#FDFDFD]"
           >
             We create content about Tech &amp; AI.
           </h2>
@@ -83,7 +84,7 @@ export default function Home() {
                   href={social.link}
                   target="_blank"
                   rel="noopener noreferrer"
-                className="flex items-center justify-center gap-3 bg-[#FDFDFD] border border-[#E5E7EB] text-[#0A192F] font-inter text-sm md:text-base font-medium px-6 py-3.5 rounded-sm hover:bg-[#0284C7] hover:text-[#FDFDFD] transition-colors duration-300 min-w-[200px]"
+                className="flex items-center justify-center gap-3 bg-[#FDFDFD] dark:bg-[#1A365D] border border-[#E5E7EB] dark:border-gray-600 text-[#0A192F] font-inter text-sm md:text-base font-medium px-6 py-3.5 rounded-sm hover:bg-[#0284C7] hover:text-[#FDFDFD] transition-colors duration-300 min-w-[200px] dark:text-[#FDFDFD] dark:hover:text-[#FDFDFD]"
               >
                 <ExternalLink size={18} />
                 {social.name}
@@ -113,7 +114,7 @@ export default function Home() {
             {featured.map((project) => (
               <div
                 key={project.num}
-                className="border border-[#E5E7EB] p-6 rounded-sm flex flex-col gap-4 hover:border-[#0284C7] transition-colors duration-300"
+                className="border border-[#E5E7EB] dark:border-gray-700 p-6 rounded-sm flex flex-col gap-4 hover:border-[#0284C7] transition-colors duration-300"
               >
                 <span
                   className="font-bebas text-[#0284C7] text-xl leading-none"
@@ -126,7 +127,7 @@ export default function Home() {
                   className="w-full h-40 object-cover rounded-sm"
                 />
                 <h3
-                  className="font-inter text-[#0A192F] text-lg font-semibold tracking-tight"
+                  className="font-inter text-[#0A192F] text-lg font-semibold tracking-tight dark:text-[#FDFDFD]"
                 >
                   {project.title}
                 </h3>
@@ -145,9 +146,9 @@ export default function Home() {
       </section>
 
       {/* Contact CTA */}
-      <section className="py-24 px-6 md:py-32 md:px-12 text-center">
+      <section className="py-24 px-6 md:py-32 md:px-12 text-center dark:bg-[#0A192F]">
         <h2
-          className="font-bebas text-[#0A192F] text-4xl md:text-5xl tracking-tight mb-6 uppercase"
+          className="font-bebas text-[#0A192F] text-4xl md:text-5xl tracking-tight mb-6 uppercase dark:text-[#FDFDFD]"
         >
           Have a project in mind?
         </h2>
@@ -155,7 +156,7 @@ export default function Home() {
           to="/contact"
           className="inline-block bg-[#0284C7] text-[#FDFDFD] font-inter text-sm md:text-base font-medium px-8 py-3.5 rounded-sm hover:bg-[#0284C7]/90 transition-colors duration-300"
         >
-          Contact Me <Mail size={18} className="ml-2" />
+          Contact Me
         </Link>
       </section>
     </main>

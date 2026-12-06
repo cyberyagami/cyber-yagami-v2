@@ -26,7 +26,7 @@ export default function Works() {
   return (
     <section
       ref={ref}
-      className="scroll-reveal bg-[#FDFDFD] min-h-screen py-20 px-6 md:py-32 md:px-12 relative overflow-hidden"
+      className="scroll-reveal bg-[#FDFDFD] dark:bg-[#0A192F] min-h-screen py-20 px-6 md:py-32 md:px-12 relative overflow-hidden"
     >
       <BackButton className="mb-8" />
       <div className="max-w-5xl mx-auto">
@@ -39,7 +39,7 @@ export default function Works() {
           {projects.map((project) => (
             <div
               key={project.num}
-              className="border-b border-[#E5E7EB] pb-12 last:border-0 last:pb-0 group relative"
+              className="border-b border-[#E5E7EB] dark:border-gray-700 pb-12 last:border-0 last:pb-0 group relative"
             >
               <div className="flex flex-col md:flex-row items-start md:items-center gap-4 md:gap-8 mb-8">
                 <span
@@ -49,7 +49,7 @@ export default function Works() {
                 </span>
                 <div className="flex-1">
                   <h3
-                    className="font-inter text-[#0A192F] text-lg md:text-xl font-semibold tracking-tight"
+                    className="font-inter text-[#0A192F] text-lg md:text-xl font-semibold tracking-tight dark:text-[#FDFDFD]"
                   >
                     {project.title}
                   </h3>
@@ -67,7 +67,7 @@ export default function Works() {
                 <img
                   src={project.image}
                   alt={project.title}
-                  className="w-full h-auto rounded-sm border border-[#E5E7EB] opacity-0 group-hover:opacity-100 transition-opacity duration-500 ease-in-out"
+                  className="w-full h-auto rounded-sm border border-[#E5E7EB] dark:border-gray-700 opacity-0 group-hover:opacity-100 transition-opacity duration-500 ease-in-out"
                 />
               </div>
             </div>
