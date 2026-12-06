@@ -1,7 +1,7 @@
 import { Link } from "react-router-dom";
 import useScrollAnimation from "../components/useScrollAnimation";
-import proj1 from "../assets/PHOTOPROJET11.png";
-import proj2 from "../assets/PHOTOPROJET21.png";
+import proj1 from "../assets/projetsave1/PHOTOPROJET11.png";
+import proj2 from "../assets/projetsave2/PHOTOPROJET21.png";
 import { ArrowUpRight } from "lucide-react";
 
 const projects = [
