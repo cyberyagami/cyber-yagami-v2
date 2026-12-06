@@ -64,6 +64,9 @@ export default function Navbar() {
               {link.name}
             </Link>
           ))}
+        </div>
+
+        <div className="flex items-center gap-4">
           <button
             onClick={toggleDark}
             className="p-2 rounded-sm hover:bg-[#E5E7EB] dark:hover:bg-gray-700 transition-colors duration-300"
@@ -71,12 +74,9 @@ export default function Navbar() {
           >
             {dark ? <Sun size={20} strokeWidth={2} /> : <Moon size={20} strokeWidth={2} />}
           </button>
-        </div>
-
-        <div className="md:hidden">
           <button
             onClick={() => setOpen((prev) => !prev)}
-            className="text-[#0A192F] hover:text-[#0284C7] transition-colors duration-300 dark:text-[#FDFDFD] dark:hover:text-[#0284C7]"
+            className="md:hidden text-[#0A192F] hover:text-[#0284C7] transition-colors duration-300 dark:text-[#FDFDFD] dark:hover:text-[#0284C7]"
             aria-label={open ? "Close menu" : "Open menu"}
             aria-expanded={open}
           >
