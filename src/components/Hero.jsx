@@ -47,7 +47,7 @@ export default function Hero() {
         <img
           src={profilePic}
           alt="Profile"
-          className="w-[300px] h-[300px] rounded-full ring-2 ring-[#0284C7] ring-offset-4 shadow-md object-cover mb-12"
+          className="w-[300px] h-[300px] rounded-full ring-2 ring-[#0284C7] ring-offset-4 shadow-md object-cover mb-12 animate-float"
         />
         <div className="inline-flex items-center gap-2 mb-8">
           <span className="w-2 h-2 rounded-full bg-[#FACC15] pulse-dot" aria-hidden="true" />
