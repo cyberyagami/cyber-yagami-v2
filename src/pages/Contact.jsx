@@ -6,7 +6,7 @@ export default function Contact() {
   const ref = useScrollAnimation();
 
   const contactLinks = [
-    { name: "LinkedIn", href: "https://linkedin.com", external: true },
+    { name: "LinkedIn", href: "https://www.linkedin.com/in/cayber-yagami-131824454/", external: true },
     { name: "Email", href: "mailto:cayberyagami@gmail.com", external: false },
   ];
 
