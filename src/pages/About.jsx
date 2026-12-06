@@ -7,7 +7,7 @@ export default function About() {
   return (
     <section
       ref={ref}
-      className="scroll-reveal bg-[#FDFDFD] dark:bg-[#0A192F] min-h-screen py-20 px-6 md:py-32 md:px-12 relative overflow-hidden"
+      className="scroll-reveal bg-transparent min-h-screen py-20 px-6 md:py-32 md:px-12 relative overflow-hidden"
     >
       <BackButton className="mb-8" />
       <div className="max-w-2xl mx-auto">

@@ -2,8 +2,8 @@ import profilePic from "../assets/PHOTO PROFILE.jpg";
 
 export default function Hero() {
   return (
-    <section className="relative bg-[#FDFDFD] dark:bg-[#0A192F] min-h-[75vh] py-8 px-6 md:py-16 md:px-12 overflow-hidden">
-      {/* Subtle background grid */}
+    <section className="relative bg-transparent min-h-screen flex flex-col justify-center items-center px-6 md:px-12 overflow-hidden">
+      {/* Subtle background grid - behind everything */}
       <div className="absolute inset-0 z-0 opacity-10 pointer-events-none" aria-hidden="true">
         <svg
           width="100%"
@@ -32,18 +32,38 @@ export default function Hero() {
         </svg>
       </div>
 
-      {/* Subtle blue circle top-right */}
-      <div
-        className="absolute -top-24 -right-24 w-[600px] h-[600px] rounded-full bg-[#0284C7] opacity-5 blur-3xl z-0 pointer-events-none"
-        aria-hidden="true"
-      />
-      {/* Subtle blue circle bottom-left */}
-      <div
-        className="absolute -bottom-24 -left-24 w-[500px] h-[500px] rounded-full bg-[#0284C7] opacity-5 blur-3xl z-0 pointer-events-none"
-        aria-hidden="true"
-      />
+      {/* Local stars floating around profile image */}
+      <div className="absolute inset-0 z-[10] pointer-events-none overflow-hidden" aria-hidden="true">
+        {[...Array(15)].map((_, i) => (
+          <div
+            key={i}
+            className="absolute rounded-full"
+            style={{
+              left: `${Math.random() * 60 + 20}%`,
+              top: `${Math.random() * 60 + 20}%`,
+              width: `${Math.random() * 4 + 2}px`,
+              height: `${Math.random() * 4 + 2}px`,
+              backgroundColor: "#0284C7",
+              opacity: Math.random() * 0.3 + 0.2,
+              boxShadow: `0 0 ${Math.random() * 8 + 4}px #0284C7`,
+              animation: `floatStar-${i} ${Math.random() * 10 + 5}s linear infinite`,
+              animationDelay: `${Math.random() * 10}s`,
+            }}
+          >
+            <style dangerouslySetInnerHTML={{
+              __html: `
+                @keyframes floatStar-${i} {
+                  0% { transform: translate(0, 0); opacity: 0.3; }
+                  50% { transform: translate(${Math.random() * 40 - 20}px, ${Math.random() * 40 - 40}px); opacity: 0.8; }
+                  100% { transform: translate(0, 0); opacity: 0.3; }
+                }
+              `,
+            }} />
+          </div>
+        ))}
+      </div>
 
-      <div className="relative z-10 flex flex-col items-center justify-center text-center max-w-2xl mx-auto">
+      <div className="relative z-[20] flex flex-col items-center justify-center text-center max-w-2xl mx-auto">
         <img
           src={profilePic}
           alt="Profile"

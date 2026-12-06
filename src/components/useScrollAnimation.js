@@ -18,6 +18,14 @@ export default function useScrollAnimation() {
     );
 
     observer.observe(element);
+
+    // If element is already in view on mount, show it immediately
+    const rect = element.getBoundingClientRect();
+    if (rect.top < window.innerHeight && rect.bottom >= 0) {
+      element.classList.add("show");
+      observer.unobserve(element);
+    }
+
     return () => observer.disconnect();
   }, []);
 

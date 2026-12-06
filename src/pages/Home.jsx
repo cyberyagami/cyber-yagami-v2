@@ -28,13 +28,13 @@ export default function Home() {
   return (
     <main
       ref={ref}
-      className="scroll-reveal bg-[#FDFDFD] dark:bg-[#0A192F] min-h-screen py-8 px-6 md:py-16 md:px-12 relative overflow-hidden"
+      className="scroll-reveal bg-transparent min-h-screen py-8 px-6 md:py-16 md:px-12 relative overflow-hidden"
     >
       {/* Hero Section */}
       <Hero />
 
       {/* Services Preview */}
-      <section id="services-preview" className="py-20 px-6 md:py-32">
+      <section id="services-preview" className="py-20 px-6 md:py-32 backdrop-blur-sm bg-white/30 dark:bg-[#0A192F]/30 border border-[#E5E7EB]/30 dark:border-gray-700/30 relative overflow-hidden">
         <div className="max-w-3xl mx-auto text-center">
           <h2
             className="font-bebas text-[#0284C7] text-4xl md:text-5xl tracking-tight mb-12 uppercase"
@@ -68,7 +68,7 @@ export default function Home() {
       </section>
 
       {/* Social Media Box */}
-      <section className="bg-[#E0F2FE] dark:bg-[#0A192F] py-20 px-6 md:py-32">
+      <section className="bg-[#E0F2FE]/40 dark:bg-[#0A192F]/40 py-20 px-6 md:py-32 backdrop-blur-md border border-[#E5E7EB]/30 dark:border-gray-700/30 relative overflow-hidden">
         <div className="max-w-2xl mx-auto text-center">
           <h2
             className="font-bebas text-[#0A192F] text-3xl md:text-4xl tracking-tight mb-6 dark:text-[#FDFDFD]"
@@ -95,7 +95,7 @@ export default function Home() {
       </section>
 
       {/* Featured Works */}
-      <section id="featured-works" className="py-20 px-6 md:py-32">
+      <section id="featured-works" className="py-20 px-6 md:py-32 relative overflow-hidden backdrop-blur-sm bg-white/20 dark:bg-[#0A192F]/20 border border-[#E5E7EB]/20 dark:border-gray-700/20">
         <div className="max-w-5xl mx-auto">
           <div className="flex flex-col md:flex-row justify-between items-end mb-10">
             <h2
@@ -146,7 +146,7 @@ export default function Home() {
       </section>
 
       {/* Contact CTA */}
-      <section className="py-24 px-6 md:py-32 md:px-12 text-center dark:bg-[#0A192F]">
+      <section className="py-24 px-6 md:py-32 md:px-12 text-center dark:bg-[#0A192F] backdrop-blur-sm bg-white/30 dark:bg-[#0A192F]/30 border border-[#E5E7EB]/30 dark:border-gray-700/30 relative overflow-hidden">
         <h2
           className="font-bebas text-[#0A192F] text-4xl md:text-5xl tracking-tight mb-6 uppercase dark:text-[#FDFDFD]"
         >

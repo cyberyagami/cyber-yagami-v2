@@ -13,7 +13,7 @@ export default function Contact() {
   return (
     <section
       ref={ref}
-      className="scroll-reveal bg-[#E0F2FE] dark:bg-[#0A192F] min-h-screen py-20 px-6 md:py-32 md:px-12 text-center relative overflow-hidden"
+      className="scroll-reveal bg-transparent min-h-screen py-20 px-6 md:py-32 md:px-12 text-center relative overflow-hidden backdrop-blur-sm bg-[#E0F2FE]/30 dark:bg-[#0A192F]/30 border border-[#E5E7EB]/30 dark:border-gray-700/30"
     >
       <BackButton className="mb-8" />
       <div className="max-w-2xl mx-auto">
