@@ -3,6 +3,7 @@ import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
 import ScrollProgress from "./components/ScrollProgress";
 import PageTransition from "./components/PageTransition";
+import ScrollToTop from "./components/ScrollToTop";
 import Home from "./pages/Home";
 import About from "./pages/About";
 import Works from "./pages/Works";
@@ -13,6 +14,7 @@ export default function App() {
   return (
     <BrowserRouter>
       <ScrollProgress />
+      <ScrollToTop />
       <div className="relative min-h-screen overflow-hidden">
         <div className="starfield">
           {[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20].map((i) => (
